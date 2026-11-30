@@ -1,34 +1,34 @@
 <script setup lang="ts">
-    import CTA from '@/assets/images/sample/sample-3.png'
+import CTA from '@/assets/images/sample/sample-3.png';
 </script>
 
 <template>
-   <section class="flex w-full justify-center mt-36 items-center">
-     <div class="flex font-sf bg-transparent rounded-lg border border-gray-200 p-16">
-        <div class="flex flex-col space-y-8">
-            <div>
-                <div class="font-bold text-2xl">
-                    <h1>
-                        Ingin Mulai Project Dengan Kami? 
-                    </h1>
-                </div>
-                <div class="text-md max-w-md font-light text-gray-600">
-                    <p>
-                        Dari website hingga desain visual, kami siap membantu mewujudkan kebutuhan digital Anda.
-                    </p>
-                </div>
-            </div>
-
-            <div class="bg-[#33B261] py-2 px-4 w-fit text-white rounded-sm shadow-lg">
-                <button>
-                    Lihat Detail
-                </button>
-            </div>
+  <section class="py-16 px-6 md:px-16 max-w-6xl mx-auto">
+    <div class="flex flex-col md:flex-row items-center justify-between gap-10 font-sf bg-white rounded-2xl border border-gray-200 p-8 md:p-14 shadow-sm">
+      <div class="flex flex-col space-y-6 max-w-lg">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-[#33B261] mb-2 block">✦ MARI BERKOLABORASI</span>
+          <h2 class="font-bold text-2xl md:text-3xl text-gray-900 leading-tight">
+            Ingin Mulai Project Dengan Kami?
+          </h2>
+          <p class="text-sm md:text-base text-gray-500 mt-3 leading-relaxed">
+            Dari website, aplikasi mobile, hingga desain visual dan video promosi, kami siap membantu mewujudkan kebutuhan digital bisnis Anda.
+          </p>
         </div>
 
         <div>
-            <img :src="CTA" alt="CTA Image" class="max-w-lg">
+          <a
+            href="#contact"
+            class="inline-flex items-center gap-2 bg-[#33B261] hover:bg-[#2A8C4B] transition-all hover:-translate-y-0.5 py-3 px-7 text-sm font-semibold text-white rounded-full shadow-md shadow-[#33B261]/25"
+          >
+            Mulai Konsultasi →
+          </a>
         </div>
+      </div>
+
+      <div class="shrink-0">
+        <img :src="CTA" alt="CTA Image" class="w-full max-w-sm md:max-w-md object-contain" />
+      </div>
     </div>
-   </section>
+  </section>
 </template>

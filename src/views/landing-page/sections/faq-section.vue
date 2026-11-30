@@ -2,39 +2,54 @@
 <script setup lang="ts">
 import FaqAccordion from "@/components/landing-page/accordion/Accordion.vue";
 
-// Definisikan datanya di sini
 const faqDataList = [
   {
-    title: "Kenapa member teh dev ganteng semua?",
+    title: "Layanan apa saja yang dikerjakan oleh Teh Developer?",
     content:
-      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio nobis ad aut saepe possimus quaerat iste ipsam odit provident eos?",
+      "Kami melayani pembuatan website & aplikasi web kustom (company profile, landing page, sistem internal, hingga e-commerce), pengembangan aplikasi mobile, desain UI/UX (web app, mobile app, game), graphic design (feed/story media sosial, poster, banner), serta video editing untuk kebutuhan promosi dan branding.",
   },
   {
-    title: "Kenapa member teh dev ganteng semua?",
+    title: "Berapa lama estimasi waktu pengerjaan satu project?",
     content:
-      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio nobis ad aut saepe possimus quaerat iste ipsam odit provident eos?",
+      "Durasi pengerjaan bergantung pada kompleksitas project. Untuk landing page atau desain grafis umumnya selesai dalam 5–10 hari kerja, sedangkan website kustom dengan dashboard admin atau aplikasi mobile membutuhkan sekitar 2–6 minggu. Timeline detail akan kami susun sebelum project dimulai.",
   },
   {
-    title: "Kenapa member teh dev ganteng semua?",
+    title: "Bagaimana sistem pembayaran dan penentuan harganya?",
     content:
-      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio nobis ad aut saepe possimus quaerat iste ipsam odit provident eos?",
+      "Biaya dihitung berdasarkan ruang lingkup fitur, tingkat kesulitan desain, dan deadline. Kami menerapkan skema pembayaran bertahap: DP 50% di awal sebelum pengerjaan dimulai dan pelunasan 50% setelah seluruh hasil akhir disetujui dan siap serah terima.",
+  },
+  {
+    title: "Apakah saya mendapatkan revisi jika ada bagian yang kurang sesuai?",
+    content:
+      "Tentu. Setiap paket layanan sudah termasuk kuota revisi (umumnya 2–3 kali revisi mayor pada tahap desain maupun pengembangan) agar hasil akhir benar-benar sesuai dengan ekspektasi dan kebutuhan bisnis Anda.",
+  },
+  {
+    title: "Apakah source code, aset desain, dan domain menjadi hak milik klien?",
+    content:
+      "Ya, 100% menjadi milik Anda setelah pelunasan selesai. Kami akan menyerahkan akses penuh ke repository source code, file master desain (Figma/PSD), file video, maupun akun hosting dan domain tanpa biaya sewa tersembunyi.",
+  },
+  {
+    title: "Apakah tersedia garansi atau maintenance setelah website rilis?",
+    content:
+      "Kami memberikan garansi perbaikan bug gratis selama 30 hari setelah project live. Jika Anda membutuhkan pemeliharaan rutin, update fitur berkala, atau pengelolaan server jangka panjang, kami juga menyediakan paket maintenance bulanan yang fleksibel.",
   },
 ];
 </script>
 
 <template>
-  <section class="max-w-3xl mt-52 mx-auto py-16 px-6">
+  <section class="max-w-3xl mx-auto py-20 px-6">
     <div class="text-center mb-10">
-        <h1 class="font-sf text-3xl font-bold leading-tight text-gray-800">
-      Pertanyaan yang Sering Ditanyakan
-    </h1>
-    <p class="text-sm text-[#A3A3A3] mt-3">
-        I’m not bad yeah, you can’t make me act right. Don’t call me darling i’m too rude
-    </p>
+      <span class="text-xs font-mono uppercase tracking-widest text-[#33B261] mb-3 block">✦ FAQ</span>
+      <h2 class="font-sf text-3xl md:text-4xl font-bold leading-tight text-gray-900">
+        Pertanyaan yang Sering Ditanyakan
+      </h2>
+      <p class="font-sf text-sm md:text-base text-gray-500 mt-3 max-w-lg mx-auto">
+        Informasi seputar alur kerja, estimasi pengerjaan, sistem pembayaran, hingga garansi layanan kami.
+      </p>
     </div>
 
     <div>
-        <FaqAccordion :dataFaq="faqDataList" accordionName="main-faq" />
+      <FaqAccordion :dataFaq="faqDataList" accordionName="main-faq" />
     </div>
   </section>
 </template>

@@ -61,7 +61,7 @@
 </script>
 
 <template>
-  <section class="mt-72">
+  <section class="py-20">
     <div>
       <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">
         Apa Kata Mereka?
