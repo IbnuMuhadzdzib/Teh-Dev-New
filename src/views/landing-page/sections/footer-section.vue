@@ -29,7 +29,7 @@ onUnmounted(() => {
 });
 
 // ── Copy Email to Clipboard ───────────────────────────────────────────────────
-const email = "hello@tehdeveloper.id";
+const email = "developedbytea@gmail.com";
 const copied = ref(false);
 
 async function copyEmail() {
@@ -215,7 +215,7 @@ function scrollToTop() {
 
                 <!-- WhatsApp -->
                 <a
-                  href="https://wa.me/6281234567890"
+                  href="https://wa.me/62895702770405"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="flex items-center gap-2 text-sm font-medium text-gray-700 hover:text-[#33B261] transition-colors"
@@ -255,7 +255,7 @@ function scrollToTop() {
             </div>
 
             <a
-              href="mailto:hello@tehdeveloper.id"
+              href="mailto:developedbytea@gmail.com"
               class="inline-flex items-center justify-center rounded-full bg-[#33B261] px-6 py-3 text-sm font-semibold text-white shadow-md shadow-[#33B261]/25 hover:bg-[#2A8C4B] hover:-translate-y-0.5 transition-all shrink-0"
             >
               Mulai Konsultasi →

@@ -30,6 +30,19 @@ const features = [
 // ── Teams ─────────────────────────────────────────────────────────────────────
 const teams = [
   {
+    name: "Ibnu Alif",
+    nickname: "Ibnu",
+    role: "Fullstack Engineer",
+    image: Ibnu,
+    linkedin: "https://www.linkedin.com/in/ibnu-alif-muhadzdzib",
+  },
+  {
+    name: "Afsar Fakhri Hermadi",
+    nickname: "Afsar",
+    role: "Graphic Designer",
+    image: Afsar,
+  },
+  {
     name: "Gaza Fathya",
     nickname: "Gaza",
     role: "Fullstack Developer",
@@ -44,13 +57,6 @@ const teams = [
     linkedin: "https://www.linkedin.com/in/muhammad-zahir-as-sajjad-a90443380/",
   },
   {
-    name: "Ibnu Alif",
-    nickname: "Ibnu",
-    role: "Fullstack Engineer",
-    image: Ibnu,
-    linkedin: "https://www.linkedin.com/in/ibnu-alif-muhadzdzib",
-  },
-  {
     name: "Abidal Farzan",
     nickname: "Farzan",
     role: "Fullstack Developer",
@@ -63,12 +69,6 @@ const teams = [
     role: "Graphic Designer",
     image: Fatir,
     linkedin: "https://www.linkedin.com/in/ahmadfatirroziq/",
-  },
-  {
-    name: "Afsar Fakhri Hermadi",
-    nickname: "Afsar",
-    role: "Graphic Designer",
-    image: Afsar,
   },
   {
     name: "Masaid Fairus Trimarsongko",
