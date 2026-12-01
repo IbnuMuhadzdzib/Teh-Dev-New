@@ -38,6 +38,16 @@ import IdnPack5 from '@/assets/images/projects/idn-pack-5.png';
 import IdnPack6 from '@/assets/images/projects/idn-pack-6.png';
 import IdnPack7 from '@/assets/images/projects/idn-pack-7.png';
 
+import Learnio1 from '@/assets/images/projects/learnio-1.png';
+import Learnio2 from '@/assets/images/projects/learnio-2.png';
+import Learnio3 from '@/assets/images/projects/learnio-3.png';
+import Learnio4 from '@/assets/images/projects/learnio-4.png';
+import Learnio5 from '@/assets/images/projects/learnio-5.png';
+import Learnio6 from '@/assets/images/projects/learnio-6.png';
+import Learnio7 from '@/assets/images/projects/learnio-7.png';
+import Learnio8 from '@/assets/images/projects/learnio-8.png';
+import Learnio9 from '@/assets/images/projects/learnio-9.png';
+
 import OptDigitalVideo from '@/assets/videos/opt-digital-seo.mp4';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
@@ -391,6 +401,47 @@ export const projectsList: ProjectData[] = [
     client: {
       name: 'Opt Digital',
       url: 'https://optdigital.io/',
+    },
+  },
+
+  // ── 9. UI/UX Web Learnio ──────────────────────────────────────────────────
+  {
+    title: 'UI/UX Web Learnio',
+    slug: 'ui-ux-web-learnio',
+    category: 'Desain UI/UX',
+    tagline: 'Konsep desain UI/UX platform e-learning interaktif dengan gamifikasi, forum komunitas, dan sertifikasi.',
+    description:
+      'Learnio adalah konsep desain UI/UX platform e-learning interaktif yang dirancang untuk memudahkan pengguna mempelajari berbagai materi dan teknologi melalui kursus online. Platform ini menggabungkan fitur pembelajaran, komunitas diskusi, sistem pencapaian, dan sertifikasi dalam satu pengalaman belajar digital.',
+    techStack: ['Figma'],
+    features: [
+      'Authentication – Desain halaman login, registrasi, login menggunakan Google dan Apple, lupa kata sandi, serta reset password',
+      'Dashboard – Menampilkan sapaan pengguna, statistik aktivitas belajar, jumlah streak, poin, tingkatan pencapaian, serta progres pembelajaran',
+      'Katalog Kursus – Berbagai pilihan kursus berdasarkan kategori dan tingkat kesulitan, dilengkapi fitur pencarian',
+      'Detail Kursus – Informasi materi pembelajaran, deskripsi kursus, daftar topik, tingkat kesulitan, serta informasi pengajar',
+      'Video Pembelajaran – Halaman akses materi video kursus serta fitur unduh video untuk belajar offline',
+      'Forum Komunitas – Fitur diskusi antarpengguna untuk berbagi pertanyaan, pengalaman, dan pengetahuan berdasarkan kategori',
+      'Leaderboard & Ranking – Peringkat pengguna berdasarkan perolehan poin dengan tingkatan Bronze, Silver, Gold, Platinum, Diamond, dan Emerald',
+      'Gamification – Sistem poin, streak harian, level, dan pencapaian untuk meningkatkan motivasi dan konsistensi belajar',
+      'Sistem Kuis – Halaman pengerjaan soal, pilihan jawaban, serta tampilan hasil pengerjaan untuk evaluasi pemahaman materi',
+      'Sertifikat – Fitur pengambilan sertifikat setelah menyelesaikan kursus, dilengkapi formulir data pengguna dan sertifikat digital',
+      'Manajemen Profil – Pengaturan informasi pribadi, foto profil, pengubahan kata sandi, serta pengelolaan informasi akun',
+    ],
+    screenshots: [
+      Learnio1,
+      Learnio2,
+      Learnio3,
+      Learnio4,
+      Learnio5,
+      Learnio6,
+      Learnio7,
+      Learnio8,
+      Learnio9,
+    ],
+    coverImage: Learnio1,
+    team: [{ name: 'Afsar Fakhri Hermadi' }],
+    client: {
+      name: 'Reyhan Nazera Rusmana',
+      url: 'https://www.linkedin.com/in/reyhan-nazera-rusmana/',
     },
   },
 ];

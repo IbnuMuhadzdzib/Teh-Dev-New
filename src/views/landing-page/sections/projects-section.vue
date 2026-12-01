@@ -107,24 +107,24 @@ function countFor(cat: FilterOption) {
             :alt="activeProject.title"
             class="w-full h-full object-cover object-top opacity-60 transition-all duration-700 group-hover:opacity-70 group-hover:scale-[1.02]"
           />
-          <div class="absolute inset-0 flex flex-col justify-end p-10 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+          <div class="absolute inset-0 flex flex-col justify-end p-10 bg-gradient-to-t from-gray-950/95 via-gray-950/60 to-gray-950/20">
             <div class="flex gap-2 mb-3 flex-wrap">
-              <span class="text-[10px] font-mono uppercase tracking-widest border border-[#33B261]/50 text-[#33B261] px-2 py-1 rounded-sm">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-widest bg-[#33B261]/25 backdrop-blur-md border border-[#33B261]/60 text-[#4ade80] px-2.5 py-1 rounded-md">
                 {{ activeProject.category }}
               </span>
               <span
                 v-for="tech in activeProject.techStack.slice(0, 3)"
                 :key="tech"
-                class="text-[10px] font-mono uppercase tracking-widest border border-white/20 text-white/40 px-2 py-1 rounded-sm"
+                class="text-[10px] font-mono font-medium uppercase tracking-widest bg-black/60 backdrop-blur-md border border-white/25 text-white/90 px-2.5 py-1 rounded-md"
               >
                 {{ tech }}
               </span>
             </div>
             <h3 class="text-3xl md:text-4xl font-bold text-white mb-3 leading-tight">{{ activeProject.title }}</h3>
-            <p class="text-white/60 text-sm max-w-sm mb-6 leading-relaxed">{{ activeProject.tagline }}</p>
+            <p class="text-white/80 text-sm max-w-sm mb-6 leading-relaxed">{{ activeProject.tagline }}</p>
             <RouterLink
               :to="{ name: 'project-detail', params: { slug: activeProject.slug } }"
-              class="inline-flex items-center gap-2 text-sm font-semibold text-white border border-white/30 px-5 py-2.5 rounded-sm hover:bg-white hover:text-gray-900 transition-all w-fit"
+              class="inline-flex items-center gap-2 text-sm font-semibold text-white bg-white/10 backdrop-blur-sm border border-white/30 px-5 py-2.5 rounded-full hover:bg-white hover:text-gray-900 transition-all w-fit"
             >
               Lihat Project
               <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -198,9 +198,9 @@ function countFor(cat: FilterOption) {
               :alt="project.title"
               class="w-full h-full object-cover object-top opacity-70 group-hover:scale-105 transition-transform duration-500"
             />
-            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+            <div class="absolute inset-0 bg-gradient-to-t from-gray-950/90 via-gray-950/40 to-transparent flex items-end p-4">
               <div>
-                <span class="text-[10px] font-mono uppercase tracking-widest text-[#33B261] mb-1 block">{{ project.category }}</span>
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-widest bg-[#33B261]/25 backdrop-blur-sm border border-[#33B261]/50 text-[#4ade80] px-2 py-0.5 rounded-md mb-1.5 inline-block">{{ project.category }}</span>
                 <h3 class="text-white font-bold text-lg">{{ project.title }}</h3>
               </div>
             </div>

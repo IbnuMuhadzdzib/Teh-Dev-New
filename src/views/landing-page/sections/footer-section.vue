@@ -236,7 +236,7 @@ function scrollToTop() {
                 </a>
 
                 <p class="pt-1 text-[11px] text-gray-400 leading-relaxed">
-                  Remote-first digital studio — konsultasi online kapan saja.
+                  Remote-first digital studio konsultasi online kapan saja.
                 </p>
               </div>
             </div>

@@ -62,8 +62,9 @@
 
 <template>
   <section class="py-20">
-    <div>
-      <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">
+    <div class="text-center mb-12 px-6">
+      <span class="text-xs font-mono uppercase tracking-widest text-[#33B261] mb-3 block">✦ TESTIMONI</span>
+      <h2 class="font-sf text-3xl md:text-4xl font-bold text-gray-900">
         Apa Kata Mereka?
       </h2>
     </div>

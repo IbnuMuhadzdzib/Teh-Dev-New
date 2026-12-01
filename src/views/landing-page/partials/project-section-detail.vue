@@ -3,6 +3,7 @@ import { computed, ref } from 'vue';
 import { useRoute, RouterLink } from 'vue-router';
 import { projectsData, projectsList } from '@/data/projectsData';
 import Navbar from '@/components/landing-page/navbar/Navbar.vue';
+import BackButton from '@/components/landing-page/BackButton.vue';
 
 const route = useRoute();
 
@@ -52,9 +53,7 @@ const relatedProjects = computed(() => {
     <div v-if="!project" class="flex flex-col items-center justify-center min-h-[70vh] text-center px-6">
       <p class="text-6xl font-bold text-gray-200 mb-4">404</p>
       <p class="text-gray-500 mb-6">Project tidak ditemukan.</p>
-      <RouterLink to="/landing-page" class="text-[#33B261] font-semibold hover:underline">
-        ← Kembali ke Beranda
-      </RouterLink>
+      <BackButton to="/landing-page#projects" label="Kembali ke Project" variant="light" />
     </div>
 
     <template v-else>
@@ -71,46 +70,41 @@ const relatedProjects = computed(() => {
         />
         <img
           v-else
-          :src="project.screenshots[0]"
+          :src="project.coverImage || project.screenshots[0]"
           :alt="project.title"
           class="absolute inset-0 w-full h-full object-cover object-top opacity-40"
         />
-        <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-gray-950/65 to-gray-950/30" />
+        <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-gray-950/80 to-gray-950/45" />
 
         <!-- Back button (below navbar) -->
         <div class="relative z-10 max-w-6xl w-full mx-auto">
-          <RouterLink
-            to="/landing-page#projects"
-            class="inline-flex items-center gap-2 text-sm text-white/80 hover:text-white bg-white/10 hover:bg-white/15 backdrop-blur-sm border border-white/15 px-3.5 py-1.5 rounded-full transition-all"
-          >
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            Kembali
-          </RouterLink>
+          <BackButton to="/landing-page#projects" label="Kembali ke Project" variant="dark" />
         </div>
 
         <!-- Hero text -->
         <div class="relative z-10 max-w-6xl w-full mx-auto mt-10">
           <div class="flex gap-2 mb-3 flex-wrap">
-            <span class="text-[10px] font-mono uppercase tracking-widest border border-[#33B261]/50 text-[#33B261] px-2 py-1 rounded-sm">
+            <span class="text-[10px] font-mono font-semibold uppercase tracking-widest bg-[#33B261]/25 backdrop-blur-md border border-[#33B261]/60 text-[#4ade80] px-2.5 py-1 rounded-md">
               {{ project.category }}
             </span>
             <span
               v-for="tech in project.techStack.slice(0, 4)"
               :key="tech"
-              class="text-[10px] font-mono uppercase tracking-widest border border-white/20 text-white/60 px-2 py-1 rounded-sm"
+              class="text-[10px] font-mono font-medium uppercase tracking-widest bg-black/60 backdrop-blur-md border border-white/25 text-white/90 px-2.5 py-1 rounded-md"
             >
               {{ tech }}
             </span>
-            <span v-if="project.techStack.length > 4" class="text-[10px] text-white/50 self-center">
+            <span
+              v-if="project.techStack.length > 4"
+              class="text-[10px] font-mono bg-black/50 backdrop-blur-md border border-white/15 text-white/85 px-2.5 py-1 rounded-md self-center"
+            >
               +{{ project.techStack.length - 4 }} lainnya
             </span>
           </div>
           <h1 class="text-3xl md:text-5xl font-bold text-white mb-2 leading-tight">
             {{ project.title }}
           </h1>
-          <p class="text-white/70 text-sm md:text-base max-w-xl">{{ project.tagline }}</p>
+          <p class="text-white/80 text-sm md:text-base max-w-xl">{{ project.tagline }}</p>
         </div>
       </div>
 
