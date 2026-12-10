@@ -26,7 +26,7 @@ const isVerified = computed(() => props.project.status === 'active');
 
 <template>
   <Card
-    class="group relative overflow-hidden cursor-pointer rounded-[24px] border border-border/40 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-500/10 bg-background"
+    class="group relative overflow-hidden cursor-pointer rounded-[24px] border border-border/40 shadow-[0_1px_8px_rgba(0,0,0,0.02)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_4px_16px_rgba(0,0,0,0.03)] bg-background"
     @click="$emit('click')"
   >
     <!-- Top Image/Preview Block -->

@@ -51,7 +51,7 @@ watch(confirmDelete, (v) => {
 </script>
 
 <template>
-  <Card class="group relative overflow-hidden transition-all duration-200 hover:shadow-md hover:shadow-primary/5 border-border/60">
+  <Card class="group relative overflow-hidden transition-all duration-200 hover:shadow-[0_4px_16px_rgba(0,0,0,0.03)] border-border/60">
     <!-- Progress bar at top -->
     <div class="h-1 bg-muted">
       <div

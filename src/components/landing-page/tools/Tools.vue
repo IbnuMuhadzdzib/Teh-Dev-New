@@ -12,7 +12,7 @@ defineProps<{
     <div
       v-for="(tool, index) in tools"
       :key="index"
-      class="bg-white p-5 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 flex items-start gap-3.5"
+      class="bg-white p-5 rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.02)] hover:shadow-[0_4px_16px_rgba(0,0,0,0.03)] transition-all duration-200 flex items-start gap-3.5"
     >
       <div class="shrink-0 bg-[#DEFFEA] text-[#33B261] p-2.5 rounded-lg flex items-center justify-center mt-0.5">
         <CheckCircle2 class="w-5 h-5" />

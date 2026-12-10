@@ -109,7 +109,7 @@ onMounted(() => {
           v-for="item in pillars"
           :key="item.title"
           href="#services"
-          class="hero-pillar group flex flex-col items-center rounded-2xl border border-gray-100 bg-white/80 p-4 text-center shadow-[0_2px_16px_rgba(0,0,0,0.03)] backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#33B261]/30 hover:shadow-md opacity-0"
+          class="hero-pillar group flex flex-col items-center rounded-2xl border border-gray-100 bg-white/80 p-4 text-center shadow-[0_1px_8px_rgba(0,0,0,0.02)] backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#33B261]/30 hover:shadow-[0_4px_16px_rgba(0,0,0,0.03)] opacity-0"
         >
           <div class="mb-2.5 flex h-10 w-10 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-110" :class="item.color">
             <component :is="item.icon" class="h-5 w-5" />

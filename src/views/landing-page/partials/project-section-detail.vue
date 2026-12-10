@@ -66,15 +66,15 @@ const relatedProjects = computed(() => {
           muted
           loop
           playsinline
-          class="absolute inset-0 w-full h-full object-cover opacity-35 blur-[2px]"
+          class="absolute inset-0 w-full h-full object-cover opacity-35 blur-[2px] scale-[1.02]"
         />
         <img
           v-else
           :src="project.coverImage || project.screenshots[0]"
           :alt="project.title"
-          class="absolute inset-0 w-full h-full object-cover object-top opacity-40"
+          class="absolute inset-0 w-full h-full object-cover object-top opacity-40 blur-[2px] scale-[1.02]"
         />
-        <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-gray-950/80 to-gray-950/45" />
+        <div class="absolute inset-0 bg-gray-950/85" />
 
         <!-- Back button (below navbar) -->
         <div class="relative z-10 max-w-6xl w-full mx-auto">
@@ -83,28 +83,32 @@ const relatedProjects = computed(() => {
 
         <!-- Hero text -->
         <div class="relative z-10 max-w-6xl w-full mx-auto mt-10">
-          <div class="flex gap-2 mb-3 flex-wrap">
-            <span class="text-[10px] font-mono font-semibold uppercase tracking-widest bg-[#33B261]/25 backdrop-blur-md border border-[#33B261]/60 text-[#4ade80] px-2.5 py-1 rounded-md">
+          <div class="flex items-center gap-2 mb-8 flex-wrap">
+            <span class="text-[10px] font-mono font-semibold uppercase tracking-widest bg-black/60 backdrop-blur-md border border-white/25 text-white/95 px-3 py-1 rounded-full">
               {{ project.category }}
             </span>
             <span
+              v-if="project.techStack.length > 0"
+              class="w-1.5 h-1.5 rounded-full bg-[#33B261] shrink-0"
+            />
+            <span
               v-for="tech in project.techStack.slice(0, 4)"
               :key="tech"
-              class="text-[10px] font-mono font-medium uppercase tracking-widest bg-black/60 backdrop-blur-md border border-white/25 text-white/90 px-2.5 py-1 rounded-md"
+              class="text-[10px] font-mono font-medium uppercase tracking-widest bg-black/60 backdrop-blur-md border border-white/25 text-white/90 px-3 py-1 rounded-full"
             >
               {{ tech }}
             </span>
             <span
               v-if="project.techStack.length > 4"
-              class="text-[10px] font-mono bg-black/50 backdrop-blur-md border border-white/15 text-white/85 px-2.5 py-1 rounded-md self-center"
+              class="text-[10px] font-mono bg-black/50 backdrop-blur-md border border-white/15 text-white/85 px-3 py-1 rounded-full"
             >
               +{{ project.techStack.length - 4 }} lainnya
             </span>
           </div>
-          <h1 class="text-3xl md:text-5xl font-bold text-white mb-2 leading-tight">
+          <h1 class="text-3xl md:text-5xl font-bold text-white mb-1 leading-[1.1]">
             {{ project.title }}
           </h1>
-          <p class="text-white/80 text-sm md:text-base max-w-xl">{{ project.tagline }}</p>
+          <p class="text-white/80 text-sm md:text-base max-w-xl leading-snug">{{ project.tagline }}</p>
         </div>
       </div>
 
@@ -322,7 +326,7 @@ const relatedProjects = computed(() => {
               v-for="rel in relatedProjects"
               :key="rel.slug"
               :to="{ name: 'project-detail', params: { slug: rel.slug } }"
-              class="group block rounded-xl overflow-hidden border border-gray-200 hover:border-[#33B261]/40 hover:shadow-md transition-all"
+              class="group block rounded-xl overflow-hidden border border-gray-200 hover:border-[#33B261]/40 hover:shadow-[0_4px_16px_rgba(0,0,0,0.03)] transition-all"
             >
               <div class="h-36 bg-gray-900 overflow-hidden relative">
                 <video

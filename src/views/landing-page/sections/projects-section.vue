@@ -99,23 +99,30 @@ function countFor(cat: FilterOption) {
             muted
             loop
             playsinline
-            class="w-full h-full object-cover opacity-60 transition-all duration-700 group-hover:opacity-70 group-hover:scale-[1.02]"
+            class="w-full h-full object-cover opacity-95 transition-all duration-700 group-hover:opacity-100 group-hover:scale-[1.02]"
           />
           <img
             v-else
             :src="activeProject.coverImage"
             :alt="activeProject.title"
-            class="w-full h-full object-cover object-top opacity-60 transition-all duration-700 group-hover:opacity-70 group-hover:scale-[1.02]"
+            class="w-full h-full object-cover object-top opacity-95 transition-all duration-700 group-hover:opacity-100 group-hover:scale-[1.02]"
           />
-          <div class="absolute inset-0 flex flex-col justify-end p-10 bg-gradient-to-t from-gray-950/95 via-gray-950/60 to-gray-950/20">
-            <div class="flex gap-2 mb-3 flex-wrap">
-              <span class="text-[10px] font-mono font-semibold uppercase tracking-widest bg-[#33B261]/25 backdrop-blur-md border border-[#33B261]/60 text-[#4ade80] px-2.5 py-1 rounded-md">
+          <div
+            class="absolute inset-0 flex flex-col justify-end p-10"
+            style="background: linear-gradient(to top, rgba(3, 7, 18, 0.9) 41%, rgba(3, 7, 18, 0.55) 52%, rgba(255, 255, 255, 0) 100%);"
+          >
+            <div class="flex items-center gap-2 mb-3.5 flex-wrap">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-widest bg-black/60 backdrop-blur-md border border-white/25 text-white/95 px-3 py-1 rounded-full">
                 {{ activeProject.category }}
               </span>
               <span
+                v-if="activeProject.techStack.length > 0"
+                class="w-1.5 h-1.5 rounded-full bg-[#33B261] shrink-0"
+              />
+              <span
                 v-for="tech in activeProject.techStack.slice(0, 3)"
                 :key="tech"
-                class="text-[10px] font-mono font-medium uppercase tracking-widest bg-black/60 backdrop-blur-md border border-white/25 text-white/90 px-2.5 py-1 rounded-md"
+                class="text-[10px] font-mono font-medium uppercase tracking-widest bg-black/60 backdrop-blur-md border border-white/25 text-white/90 px-3 py-1 rounded-full"
               >
                 {{ tech }}
               </span>
@@ -135,15 +142,15 @@ function countFor(cat: FilterOption) {
         </div>
 
         <!-- Right: project list tabs -->
-        <div class="col-span-2 flex flex-col divide-y divide-gray-100 bg-white overflow-y-auto">
+        <div class="col-span-2 flex flex-col divide-y divide-gray-200/80 bg-white overflow-y-auto custom-scrollbar snap-y snap-mandatory">
           <button
             v-for="(project, i) in filteredProjects"
             :key="project.slug"
             @click="setActive(i)"
-            class="flex items-start gap-4 p-5 text-left transition-all duration-200 hover:bg-gray-50 border-l-4"
-            :class="activeIndex === i ? 'bg-gray-50 border-[#33B261]' : 'border-transparent'"
+            class="h-1/4 shrink-0 snap-start flex items-center gap-4 px-5 py-4 text-left transition-colors duration-200 overflow-hidden"
+            :class="activeIndex === i ? 'bg-gray-100/90' : 'bg-white hover:bg-gray-50/80'"
           >
-            <div class="flex-shrink-0 w-16 h-14 rounded overflow-hidden bg-gray-100 relative">
+            <div class="flex-shrink-0 w-16 h-14 rounded-lg overflow-hidden bg-gray-100 relative">
               <video
                 v-if="project.videoSrc"
                 :src="project.videoSrc"
@@ -162,8 +169,12 @@ function countFor(cat: FilterOption) {
             </div>
             <div class="flex-1 min-w-0">
               <span
-                class="text-[10px] font-mono uppercase tracking-wider px-1.5 py-0.5 rounded-sm mb-1 inline-block"
-                :class="activeIndex === i ? 'bg-[#33B261]/10 text-[#33B261]' : 'bg-gray-100 text-gray-400'"
+                class="text-[10px] font-mono uppercase tracking-wider px-2.5 py-0.5 rounded-full border mb-1.5 inline-block"
+                :class="
+                  activeIndex === i
+                    ? 'bg-[#33B261]/10 border-[#33B261]/30 text-[#33B261]'
+                    : 'bg-gray-100 border-gray-200/70 text-gray-500'
+                "
               >
                 {{ project.category }}
               </span>
@@ -180,7 +191,7 @@ function countFor(cat: FilterOption) {
           v-for="project in filteredProjects"
           :key="project.slug"
           :to="{ name: 'project-detail', params: { slug: project.slug } }"
-          class="group block rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-shadow"
+          class="group block rounded-xl overflow-hidden border border-gray-200 shadow-[0_1px_8px_rgba(0,0,0,0.02)] hover:shadow-[0_4px_16px_rgba(0,0,0,0.03)] transition-shadow"
         >
           <div class="relative h-52 bg-gray-900 overflow-hidden">
             <video
@@ -221,3 +232,31 @@ function countFor(cat: FilterOption) {
 
   </section>
 </template>
+
+<style scoped>
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #9ca3af;
+}
+
+.custom-scrollbar::-webkit-scrollbar-button {
+  display: none;
+}
+</style>

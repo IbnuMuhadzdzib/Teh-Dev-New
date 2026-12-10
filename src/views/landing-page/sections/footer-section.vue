@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, ref } from "vue";
 import { RouterLink } from "vue-router";
-import { ArrowUp, Check, Copy, Globe, Mail, MessageCircle, Sparkles } from "@lucide/vue";
+import { ArrowUp, Check, Copy, Globe, Mail, MessageCircle } from "@lucide/vue";
 import SimpleLogo from "@/assets/images/simple-tehdev.png";
+import MascotFooter from "@/components/landing-page/MascotFooter.vue"
 
 // ── Live WIB Clock (Observatory-style specimen header) ────────────────────────
 const currentTime = ref("");
@@ -42,17 +43,11 @@ async function copyEmail() {
   }
 }
 
-// ── Interactive Mascot Placeholder ────────────────────────────────────────────
-const mascotQuotes = [
-  "Seduh teh dulu, baru ngoding 🍵",
-  "Ada ide website? Yuk diskusi!",
-  "Remote-first studio, ready to ship 🚀",
-  "Klik email di kanan buat mulai!",
-];
-const quoteIndex = ref(0);
+// ── Interactive Mascot ────────────────────────────────────────────────────────
+const mascotRef = ref<InstanceType<typeof MascotFooter> | null>(null);
 
-function cycleMascotQuote() {
-  quoteIndex.value = (quoteIndex.value + 1) % mascotQuotes.length;
+function handleMascotClick() {
+  mascotRef.value?.trigger();
 }
 
 // ── Navigation Data ───────────────────────────────────────────────────────────
@@ -86,10 +81,10 @@ function scrollToTop() {
 
 <template>
   <footer id="contact" class="relative z-[60] w-full mt-16 font-sf">
-    <div class="w-full min-h-screen flex flex-col justify-between border-t border-gray-200 bg-white overflow-hidden">
+    <div class="w-full min-h-screen lg:h-screen lg:min-h-[620px] flex flex-col justify-between border-t border-gray-200 bg-white overflow-hidden">
 
       <!-- ── Top Metadata / Specimen Bar (Observatory inspired) ──────────────── -->
-      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gray-200 px-6 md:px-10 py-4 bg-gray-50/70">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gray-200 px-6 md:px-10 py-2.5 bg-gray-50/70 shrink-0">
         <div class="flex items-center gap-2.5">
           <img :src="SimpleLogo" alt="Teh Developer" class="h-6 w-6 object-contain" />
           <span class="font-bold text-sm tracking-tight text-gray-900">TEH DEVELOPER</span>
@@ -115,49 +110,33 @@ function scrollToTop() {
       </div>
 
       <!-- ── Main Split Grid ─────────────────────────────────────────────────── -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 flex-1 border-b border-gray-200">
+      <div class="grid grid-cols-1 lg:grid-cols-12 flex-1 min-h-0 border-b border-gray-200">
 
-        <!-- Left: Mascot .GIF Placeholder Box -->
-        <div class="lg:col-span-5 border-b lg:border-b-0 lg:border-r border-gray-200 p-6 md:p-8 flex flex-col justify-between bg-[linear-gradient(rgba(0,0,0,0.025)_1px,transparent_1px),linear-gradient(90deg,rgba(0,0,0,0.025)_1px,transparent_1px)] bg-[size:24px_24px]">
-          <div class="flex items-center justify-between text-[10px] font-mono uppercase tracking-widest text-gray-400">
-            <span>MASCOT / TEH-01.GIF</span>
+        <!-- Left: Interactive Mascot Box -->
+        <div class="lg:col-span-5 border-b lg:border-b-0 lg:border-r border-gray-200 p-4 md:p-6 flex flex-col justify-between min-h-0 bg-[linear-gradient(rgba(0,0,0,0.025)_1px,transparent_1px),linear-gradient(90deg,rgba(0,0,0,0.025)_1px,transparent_1px)] bg-[size:24px_24px]">
+          <div class="flex items-center justify-between text-[10px] font-mono uppercase tracking-widest text-gray-400 shrink-0">
+            <span>MASCOT / TEH-01</span>
             <span class="rounded-full bg-emerald-50 text-[#33B261] px-2 py-0.5 border border-emerald-200">Interactive</span>
           </div>
 
-          <!-- Mascot Slot (Klik untuk ganti quote; ganti kontennya dengan <img src="...@/assets/images/mascot.gif" />) -->
+          <!-- Mascot Slot -->
           <button
             type="button"
-            @click="cycleMascotQuote"
-            class="group relative my-6 flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-gray-300 bg-white/80 hover:border-[#33B261] hover:bg-emerald-50/30 transition-all duration-300 p-6 min-h-[220px] cursor-pointer text-center"
+            @click="handleMascotClick"
+            class="group relative my-2 flex-1 min-h-0 w-full flex items-center justify-center rounded-2xl border-2 border-dashed border-gray-300 bg-white/80 hover:border-[#33B261] hover:bg-emerald-50/30 transition-all duration-300 p-1.5 cursor-pointer overflow-hidden"
             title="Klik maskot!"
           >
-            <!-- Speech bubble -->
-            <div class="mb-4 rounded-full bg-gray-900 text-white px-4 py-1.5 text-xs font-medium shadow-md transition-transform duration-300 group-hover:-translate-y-1">
-              {{ mascotQuotes[quoteIndex] }}
-            </div>
-
-            <!-- Placeholder visual untuk .gif maskot -->
-            <!-- TODO: Ganti div di bawah ini dengan <img src="@/assets/images/mascot.gif" alt="Maskot Teh Developer" class="h-32 w-32 object-contain" /> -->
-            <div class="flex h-28 w-28 items-center justify-center rounded-2xl bg-[#33B261]/10 border border-[#33B261]/20 transition-transform duration-300 group-hover:scale-105 group-hover:rotate-3">
-              <div class="flex flex-col items-center gap-1.5 text-[#33B261]">
-                <Sparkles class="h-8 w-8 animate-pulse" />
-                <span class="font-mono text-[10px] font-bold tracking-wider uppercase">Mascot .GIF</span>
-              </div>
-            </div>
-
-            <span class="mt-3 text-[11px] text-gray-400">
-              Space placeholder untuk maskot <code class="font-mono text-gray-500">.gif</code> • Klik untuk interaksi
-            </span>
+            <MascotFooter ref="mascotRef" />
           </button>
 
-          <div class="flex items-center justify-between text-xs text-gray-400">
+          <div class="flex items-center justify-between text-xs text-gray-400 shrink-0">
             <span>Senin – Sabtu, 09.00 – 18.00 WIB</span>
             <span class="font-mono text-[11px] text-[#33B261]">100% Digital</span>
           </div>
         </div>
 
         <!-- Right: Pill-badged Columns + Bold Statement -->
-        <div class="lg:col-span-7 p-6 md:p-10 flex flex-col justify-between gap-10">
+        <div class="lg:col-span-7 p-6 md:p-8 flex flex-col justify-between gap-6 min-h-0">
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
 
             <!-- Column 1: Menu -->
@@ -265,10 +244,10 @@ function scrollToTop() {
       </div>
 
       <!-- ── Bottom Giant Wordmark + Interactive Stickers (Truus + Opnest inspired) ── -->
-      <div class="relative overflow-hidden bg-gradient-to-b from-white to-emerald-50/60 px-6 pt-10 pb-6 select-none">
+      <div class="relative overflow-hidden bg-gradient-to-b from-white to-emerald-50/60 px-6 pt-5 pb-3.5 select-none shrink-0">
         <!-- Giant wordmark -->
         <div class="text-center">
-          <p class="font-black uppercase tracking-tighter text-gray-900/10 leading-[0.85] text-[clamp(48px,11vw,140px)]">
+          <p class="font-black uppercase tracking-tighter text-gray-900/10 leading-[0.85] text-[clamp(40px,7.5vw,100px)]">
             TEHDEV
           </p>
         </div>
@@ -286,7 +265,7 @@ function scrollToTop() {
         </div>
 
         <!-- Copyright row -->
-        <div class="relative z-10 mt-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-400">
+        <div class="relative z-10 mt-2 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-400">
           <p>© 2026 tehdeveloper.id — Hak cipta dilindungi.</p>
           <p class="font-mono text-[11px]">Built with Vue 3 • Remote-First Studio</p>
         </div>

@@ -4,29 +4,45 @@
 
     import Feedback from '@/components/landing-page/feedback/Feedback.vue'
 
-    import SampleImage from '@/assets/images/sample/sample-2.png'
+    import UserDummy1 from '@/assets/images/user-dummy-1.jpg'
+    import UserDummy2 from '@/assets/images/user-dummy-2.jpg'
+    import UserDummy3 from '@/assets/images/user-dummy-3.jpg'
 
     const feedbacksData=[
         {
-            word: 'Ahmad Fatir Roziq is a highly reliable designer with strong expertise in Graphic Design. He consistently delivers compelling, well-structured work with great attention to detail. Graphic Design. ',
-            src: SampleImage,
-            alt:'Feedback 1',
-            name: 'Fauzan Muhammad',
-            role: 'Founder of Deepverse Team, President Pions Council',
+            word: 'Sistem admin panel dan aplikasi mobile untuk uji kompetensi kami berjalan sangat lancar. Proses pendaftaran asesi, pengisian formulir BNSP, hingga tanda tangan digital jadi jauh lebih rapi dan efisien.',
+            src: UserDummy1,
+            alt:'Testimoni Dendi Ferdinal',
+            name: 'Dendi Ferdinal',
+            role: 'LSP Manajemen Kewirausahaan Cerdas (LSP MKC)',
         },
         {
-            word: 'Ahmad Fatir Roziq is a highly reliable designer with strong expertise in Graphic Design. He consistently delivers compelling, well-structured work with great attention to detail. Graphic Design. ',
-            src: SampleImage,
-            alt:'Feedback 1',
-            name: 'Fauzan Muhammad',
-            role: 'Founder of Deepverse Team, President Pions Council',
+            word: 'Undangan digitalnya elegan, animasinya halus banget, dan fitur generator link WhatsApp-nya sangat membantu saat menyebarkan undangan ke tamu. Semua informasi akad dan lokasi tersampaikan dengan rapi.',
+            src: UserDummy2,
+            alt:'Testimoni Ibnu Farhan Thorik',
+            name: 'Ibnu Farhan Thorik',
+            role: 'Klien Website Undangan Pernikahan',
         },
         {
-            word: 'Ahmad Fatir Roziq is a highly reliable designer with strong expertise in Graphic Design. He consistently delivers compelling, well-structured work with great attention to detail. Graphic Design. ',
-            src: SampleImage,
-            alt:'Feedback 1',
-            name: 'Fauzan Muhammad',
-            role: 'Founder of Deepverse Team, President Pions Council',
+            word: 'Hasil website undangannya sesuai ekspektasi, tampilannya nyaman dilihat di HP dan fitur ucapan serta generator nama tamunya gampang dipakai. Tamu-tamu juga banyak yang memuji desainnya.',
+            src: UserDummy3,
+            alt:'Testimoni Rizwan Suhaimy Batubara',
+            name: 'Rizwan Suhaimy Batubara',
+            role: 'Klien Website Undangan Pernikahan',
+        },
+        {
+            word: 'Desain UI/UX platform e-learning Learnio yang dibuat sangat modern, terstruktur, dan mudah dipahami alurnya. Mulai dari dashboard, gamifikasi, sampai forum komunitasnya terasa nyaman digunakan.',
+            src: UserDummy1,
+            alt:'Testimoni Raihan Nazera',
+            name: 'Raihan Nazera',
+            role: 'Klien Desain UI/UX Web Learnio',
+        },
+        {
+            word: 'Aplikasi IDN Paketku sangat membantu pengelolaan dan pelacakan paket masuk di lingkungan asrama. Data santri dan pegawai terorganisir rapi dengan fitur import Excel dan pantauan status yang real-time.',
+            src: UserDummy2,
+            alt:'Testimoni Muhammad Aji',
+            name: 'Muhammad Aji',
+            role: 'IDN Boarding School (IDN Paketku)',
         },
     ]
     const trackRef = ref<HTMLElement | null>(null);

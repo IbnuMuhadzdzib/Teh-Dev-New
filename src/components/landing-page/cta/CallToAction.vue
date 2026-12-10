@@ -27,7 +27,7 @@ import CTA from '@/assets/images/sample/sample-3.png';
       </div>
 
       <div class="shrink-0">
-        <img :src="CTA" alt="CTA Image" class="w-full max-w-sm md:max-w-md object-contain" />
+        <img :src="CTA" alt="CTA Image" class="w-full max-w-sm md:max-w-md rounded-2xl object-contain" />
       </div>
     </div>
   </section>

@@ -3,9 +3,9 @@ import BantuinOnline1 from '@/assets/images/projects/bantuin-online-1.png';
 import BantuinOnline2 from '@/assets/images/projects/bantuin-online-2.png';
 import BantuinOnline3 from '@/assets/images/projects/bantuin-online-3.png';
 
-import Yamazaki1 from '@/assets/images/projects/yamazaki-1.png';
-import Yamazaki2 from '@/assets/images/projects/yamazaki-2.png';
-import Yamazaki3 from '@/assets/images/projects/yamazaki-3.png';
+// import Yamazaki1 from '@/assets/images/projects/yamazaki-1.png';
+// import Yamazaki2 from '@/assets/images/projects/yamazaki-2.png';
+// import Yamazaki3 from '@/assets/images/projects/yamazaki-3.png';
 
 import ManajemenDbj1 from '@/assets/images/projects/manajemen-dbj-1.png';
 import ManajemenDbj2 from '@/assets/images/projects/manajemen-dbj-2.png';
@@ -48,7 +48,33 @@ import Learnio7 from '@/assets/images/projects/learnio-7.png';
 import Learnio8 from '@/assets/images/projects/learnio-8.png';
 import Learnio9 from '@/assets/images/projects/learnio-9.png';
 
+import BantuinonlineDashboard1 from '@/assets/images/projects/bantuinonline-dashboard-1.png';
+import BantuinonlineDashboard2 from '@/assets/images/projects/bantuinonline-dashboard-2.png';
+import BantuinonlineDashboard3 from '@/assets/images/projects/bantuinonline-dashboard-3.png';
+import BantuinonlineDashboard4 from '@/assets/images/projects/bantuinonline-dashboard-4.png';
+import BantuinonlineDashboard5 from '@/assets/images/projects/bantuinonline-dashboard-5.png';
+
 import OptDigitalVideo from '@/assets/videos/opt-digital-seo.mp4';
+
+import WeddingSuhemy1 from '@/assets/images/projects/wedding-suhemy-1.png';
+import WeddingSuhemy2 from '@/assets/images/projects/wedding-suhemy-2.png';
+import WeddingSuhemy3 from '@/assets/images/projects/wedding-suhemy-3.png';
+import WeddingSuhemy4 from '@/assets/images/projects/wedding-suhemy-4.png';
+import WeddingSuhemy5 from '@/assets/images/projects/wedding-suhemy-5.png';
+import WeddingSuhemy6 from '@/assets/images/projects/wedding-suhemy-6.png';
+import WeddingSuhemy7 from '@/assets/images/projects/wedding-suhemy-7.png';
+import WeddingSuhemy8 from '@/assets/images/projects/wedding-suhemy-8.png';
+import WeddingSuhemy9 from '@/assets/images/projects/wedding-suhemy-9.png';
+
+import WeddingThorik1 from '@/assets/images/projects/wedding-thorik-1.png';
+import WeddingThorik2 from '@/assets/images/projects/wedding-thorik-2.png';
+import WeddingThorik3 from '@/assets/images/projects/wedding-thorik-3.png';
+import WeddingThorik4 from '@/assets/images/projects/wedding-thorik-4.png';
+import WeddingThorik5 from '@/assets/images/projects/wedding-thorik-5.png';
+import WeddingThorik6 from '@/assets/images/projects/wedding-thorik-6.png';
+import WeddingThorik7 from '@/assets/images/projects/wedding-thorik-7.png';
+import WeddingThorik8 from '@/assets/images/projects/wedding-thorik-8.png';
+import WeddingThorik9 from '@/assets/images/projects/wedding-thorik-9.png';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 export type ProjectCategory =
@@ -269,7 +295,53 @@ export const projectsList: ProjectData[] = [
     client: { name: 'Bantuinonline' },
   },
 
-  // ── 5. Web Marketing Yamazaki MYROTI ─────────────────────────────────────
+  // ── 5. Bantuinonline — Dashboard Manajemen Bisnis ─────────────────────────
+  {
+    title: 'Bantuinonline — Dashboard Manajemen Bisnis',
+    slug: 'bantuinonline-dashboard',
+    category: 'Web Development',
+    tagline: 'Dashboard admin Filament untuk mengelola klien, pesanan, proyek, tugas, karyawan, invoice PDF, dan pembayaran.',
+    description:
+      'Bantuinonline adalah platform web untuk mengelola klien, pesanan, proyek, tugas, karyawan, invoice, pembayaran, dan review.',
+    techStack: [
+      'Laravel 12',
+      'PHP 8.4',
+      'Filament 5',
+      'Livewire 4',
+      'Tailwind CSS 4',
+      'Vite 7',
+      'MySQL',
+      'DomPDF',
+      'Spatie Laravel Permission',
+    ],
+    features: [
+      'Dashboard admin',
+      'Manajemen role dan permission',
+      'CRUD order, proyek, tugas, dan karyawan',
+      'Pelacakan status proyek dan pembayaran',
+      'Pembuatan serta pengunduhan invoice PDF',
+      'Upload aset proyek',
+      'Notifikasi perubahan status',
+      'Pencarian dan filter data',
+      'Halaman profil dan pengaturan akun',
+    ],
+    screenshots: [
+      BantuinonlineDashboard1,
+      BantuinonlineDashboard2,
+      BantuinonlineDashboard3,
+      BantuinonlineDashboard4,
+      BantuinonlineDashboard5,
+    ],
+    coverImage: BantuinonlineDashboard1,
+    team: [{ name: 'Muhammad Zahir As-Sajjad' }],
+    client: {
+      name: 'PT. Bantuonline',
+      url: 'https://www.linkedin.com',
+    },
+  },
+
+  // ── 6. Web Marketing Yamazaki MYROTI (Disabled sementara: belum ada izin display) ──
+  /*
   {
     title: 'Web Marketing Yamazaki MYROTI',
     slug: 'yamazaki-myroti',
@@ -306,8 +378,9 @@ export const projectsList: ProjectData[] = [
       url: 'https://www.linkedin.com/company/yamazaki-indonesia',
     },
   },
+  */
 
-  // ── 6. Sistem Manajemen PKDBJ ─────────────────────────────────────────────
+  // ── 7. Sistem Manajemen PKDBJ ─────────────────────────────────────────────
   {
     title: 'Sistem Manajemen PKDBJ',
     slug: 'manajemen-pkdbj',
@@ -347,7 +420,7 @@ export const projectsList: ProjectData[] = [
     client: { name: 'PT. Dipuro Berkah Jaya' },
   },
 
-  // ── 7. Desain Promosi Sosial Media ───────────────────────────────────────
+  // ── 8. Desain Promosi Sosial Media ───────────────────────────────────────
   {
     title: 'Desain Promosi Sosial Media',
     slug: 'desain-promosi-kompak-teknik',
@@ -370,7 +443,7 @@ export const projectsList: ProjectData[] = [
     },
   },
 
-  // ── 8. Opt Digital – Electrician Local SEO Promotional Video ──────────────
+  // ── 9. Opt Digital – Electrician Local SEO Promotional Video ──────────────
   {
     title: 'Opt Digital – Electrician Local SEO Video',
     slug: 'opt-digital-seo',
@@ -404,7 +477,7 @@ export const projectsList: ProjectData[] = [
     },
   },
 
-  // ── 9. UI/UX Web Learnio ──────────────────────────────────────────────────
+  // ── 10. UI/UX Web Learnio ─────────────────────────────────────────────────
   {
     title: 'UI/UX Web Learnio',
     slug: 'ui-ux-web-learnio',
@@ -442,6 +515,95 @@ export const projectsList: ProjectData[] = [
     client: {
       name: 'Reyhan Nazera Rusmana',
       url: 'https://www.linkedin.com/in/reyhan-nazera-rusmana/',
+    },
+  },
+
+  // ── 11. Undangan Pernikahan Digital – Suhaimy & Arni ─────────────────────
+  {
+    title: 'Undangan Pernikahan Digital – Suhaimy & Arni',
+    slug: 'wedding-suhemy',
+    category: 'Web Development',
+    tagline: 'Website undangan pernikahan digital interaktif dengan generator link tamu & ucapan real-time.',
+    description:
+      "Website undangan pernikahan digital (Walimatul 'Urs) untuk Suhaimy & Arni dengan desain mobile-first, cover personalisasi nama tamu (?to=), musik latar nasyid otomatis, hitung mundur acara, integrasi peta lokasi, adab walimah, kado cashless, serta halaman generator link undangan WhatsApp.",
+    techStack: [
+      'HTML5',
+      'CSS3',
+      'Tailwind CSS',
+      'JavaScript',
+      'AOS',
+      'Animate.css',
+      'Google Apps Script',
+      'Google Sheets',
+      'Vercel',
+    ],
+    features: [
+      'Cover Undangan Personalisasi – sambutan nama tamu otomatis dari query parameter (?to=), animasi daun berguguran (Canvas), serta transisi buka undangan ke halaman utama',
+      'Generator Link Undangan (/generator.html) – input daftar nama tamu massal untuk membuat tautan undangan personal dan pesan WhatsApp siap kirim dengan satu klik salin',
+      'Hitung Mundur & Detail Acara – countdown real-time menuju hari pernikahan, informasi Akad Nikah & Resepsi, serta tombol navigasi langsung ke Google Maps',
+      'Kesan & Ucapan Pernikahan – formulir kehadiran dan ucapan tamu terintegrasi Google Apps Script & Google Sheets lengkap dengan paginasi',
+      'Adab Walimah & Kado Cashless – panduan adab menghadiri walimah serta kartu informasi rekening dengan tombol salin nomor rekening otomatis',
+      'Audio Nasyid Latar – pemutaran audio latar otomatis setelah interaksi pengguna dengan kontrol musik',
+    ],
+    screenshots: [
+      WeddingSuhemy1,
+      WeddingSuhemy2,
+      WeddingSuhemy3,
+      WeddingSuhemy4,
+      WeddingSuhemy5,
+      WeddingSuhemy6,
+      WeddingSuhemy7,
+      WeddingSuhemy8,
+      WeddingSuhemy9,
+    ],
+    coverImage: WeddingSuhemy1,
+    team: [{ name: 'Ibnu Muhadzdzib' }],
+    client: {
+      name: 'Rizwan Suhaimy Batubara',
+    },
+  },
+
+  // ── 12. Undangan Pernikahan Digital – Farhan & Nina ──────────────────────
+  {
+    title: 'Undangan Pernikahan Digital – Farhan & Nina',
+    slug: 'wedding-thorik',
+    category: 'Web Development',
+    tagline: 'Aplikasi web undangan pernikahan Vue 3 & GSAP dengan animasi sinematik dan generator WhatsApp.',
+    description:
+      'Website undangan pernikahan digital berbasis Vue 3, TypeScript, dan GSAP untuk Ibnu Farhan Thorik & Nina Fitriani. Dilengkapi animasi pembuka terkoordinasi, preload aset, dukungan filter acara (?e=akad / ?e=resepsi), ucapan tamu via Vercel Serverless & Google Sheets, serta halaman /generator untuk membuat tautan dan pesan WhatsApp per tamu.',
+    techStack: [
+      'TypeScript',
+      'Vue 3',
+      'Vue Router',
+      'Vite',
+      'GSAP',
+      'Vercel Serverless',
+      'Google Sheets API',
+      'Google Auth Library',
+    ],
+    features: [
+      'Preload & Animasi Pembuka GSAP – pemuatan aset kritis (useAssetReady), layar loading, cover arch, serta timeline GSAP yang mulus dengan dukungan prefers-reduced-motion',
+      'Personalisasi Tamu & Filter Acara – sapaan tamu dinamis via query ?to= dan penyesuaian konten serta jadwal otomatis berdasarkan parameter ?e= (akad/resepsi)',
+      'Generator Undangan (/generator) – pembuat tautan personal dan template pesan WhatsApp siap kirim yang terhubung langsung dengan data undangan',
+      'Countdown & Jadwal Otomatis – hitung mundur dinamis menuju Akad Nikah, Resepsi, hingga status selesai dengan format waktu Asia/Jakarta (Intl.DateTimeFormat)',
+      'Buku Tamu & RSVP Serverless (/api/comments) – integrasi Google Sheets melalui Vercel Serverless Function lengkap dengan validasi input, honeypot, dan rate limit',
+      'Informasi Mempelai, Ayat & Doa, Amplop Digital & Pengiriman Kado – section modular yang dapat diaktifkan/dinonaktifkan dari satu sumber data terpusat',
+    ],
+    screenshots: [
+      WeddingThorik1,
+      WeddingThorik2,
+      WeddingThorik3,
+      WeddingThorik4,
+      WeddingThorik5,
+      WeddingThorik6,
+      WeddingThorik7,
+      WeddingThorik8,
+      WeddingThorik9,
+    ],
+    coverImage: WeddingThorik1,
+    team: [{ name: 'Ibnu Muhadzdzib' }],
+    client: {
+      name: 'Ibnu Farhan Thorik',
     },
   },
 ];

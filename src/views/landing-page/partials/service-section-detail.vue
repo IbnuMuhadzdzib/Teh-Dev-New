@@ -80,7 +80,7 @@ function getTilt(index: number) {
           <div
             v-for="(item, i) in service.benefits"
             :key="i"
-            class="p-7 bg-white border border-gray-100 shadow-[0_4px_24px_rgba(0,0,0,0.04)] rounded-2xl hover:shadow-[0_4px_32px_rgba(0,0,0,0.08)] transition-shadow"
+            class="p-7 bg-white border border-gray-100 shadow-[0_1px_8px_rgba(0,0,0,0.02)] rounded-2xl hover:shadow-[0_4px_16px_rgba(0,0,0,0.03)] transition-shadow"
           >
             <span
               class="w-9 h-9 bg-[#33B261] text-white flex items-center justify-center rounded-lg font-bold text-sm mb-5"
@@ -137,7 +137,7 @@ function getTilt(index: number) {
             v-for="(proj, i) in relevantProjects"
             :key="proj.slug"
             :to="{ name: 'project-detail', params: { slug: proj.slug } }"
-            class="group relative w-64 sm:w-60 bg-white rounded-2xl border border-gray-200/90 p-3 shadow-md hover:shadow-2xl transition-all duration-300 ease-out hover:rotate-0 hover:-translate-y-4 hover:scale-105 hover:z-30"
+            class="group relative w-64 sm:w-60 bg-white rounded-2xl border border-gray-200/90 p-3 shadow-[0_1px_8px_rgba(0,0,0,0.02)] hover:shadow-[0_4px_16px_rgba(0,0,0,0.03)] transition-all duration-300 ease-out hover:rotate-0 hover:-translate-y-4 hover:scale-105 hover:z-30"
             :class="getTilt(i)"
           >
             <!-- Green clip/pin at top (Astro inspired) -->
