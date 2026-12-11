@@ -28,14 +28,14 @@ const activeIndex = ref(0);
 <template>
   <!-- Desktop: Interactive Accordion Gallery -->
   <div
-    class="hidden md:flex w-full"
+    class="hidden lg:flex w-full"
     :style="{ gap: `${gap}px`, height: typeof height === 'number' ? `${height}px` : height }"
   >
     <div
       v-for="(item, index) in items"
       :key="index"
       class="group relative overflow-hidden rounded-2xl cursor-pointer transition-[flex] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] flex flex-col bg-white border border-gray-200/80 shadow-sm"
-      :class="activeIndex === index ? 'flex-[2.8_2.8_0%] shadow-lg border-[#33B261]/30' : 'flex-[1_1_0%]'"
+      :class="activeIndex === index ? 'flex-[4_4_0%] shadow-lg border-[#33B261]/30' : 'flex-[1_1_0%]'"
       @mouseenter="activeIndex = index"
       @click="activeIndex = index"
     >
@@ -44,7 +44,7 @@ const activeIndex = ref(0);
         <img
           :src="item.image"
           :alt="item.name"
-          class="absolute inset-0 w-full h-full object-cover object-[50%_20%] transition-all duration-700"
+          class="absolute inset-0 w-full h-full object-cover object-top transition-all duration-700"
           :class="activeIndex === index ? 'grayscale-0 scale-100' : 'grayscale scale-[1.03]'"
           draggable="false"
         />
@@ -105,8 +105,8 @@ const activeIndex = ref(0);
     </div>
   </div>
 
-  <!-- Mobile: Snap Scroll Cards -->
-  <div class="flex md:hidden gap-4 overflow-x-auto pb-4 snap-x snap-mandatory">
+  <!-- Mobile & Tablet: Snap Scroll Cards -->
+  <div class="flex lg:hidden gap-4 overflow-x-auto pb-4 snap-x snap-mandatory">
     <div
       v-for="(item, index) in items"
       :key="index"

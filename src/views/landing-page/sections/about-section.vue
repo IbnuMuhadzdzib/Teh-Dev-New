@@ -9,13 +9,13 @@ import FeatureIcon from "@/components/landing-page/feature/FeatureIcon.vue";
 import FeatureLabel from "@/components/landing-page/feature/FeatureLabel.vue";
 import AccordionGallery from "@/components/AccordionGallery/AccordionGallery.vue";
 
-import Ibnu from "@/assets/images/teams/teams-ibnu.png";
-import Gaza from "@/assets/images/teams/teams-fathya.png";
-import Fatir from "@/assets/images/teams/teams-fatir.png";
-import Farzan from "@/assets/images/teams/teams-farzan.png";
-import Zahir from "@/assets/images/teams/teams-zahir.png";
-import Afsar from "@/assets/images/teams/teams-afsar.jpeg";
-import Fairus from "@/assets/images/teams/teams-fairus.png";
+import Ibnu from "@/assets/images/teams/revisi/teams-ibnu-tehdev.webp";
+import Gaza from "@/assets/images/teams/revisi/teams-fathya-tehdev.webp";
+import Fatir from "@/assets/images/teams/revisi/teams-fatir-tehdev.webp";
+import Farzan from "@/assets/images/teams/revisi/teams-farzan-tehdev.webp";
+import Zahir from "@/assets/images/teams/revisi/teams-zahir-tehdev.webp";
+import Afsar from "@/assets/images/teams/revisi/teams-afsar-tehdev.webp";
+import Fairus from "@/assets/images/teams/revisi/teams-fairus-tehdev.webp";
 
 // ── Features (marquee) ────────────────────────────────────────────────────────
 const features = [
@@ -143,6 +143,6 @@ const resumeMarquee = () => {
       </p>
     </div>
 
-    <AccordionGallery :items="teams" :height="520" :gap="14" />
+    <AccordionGallery :items="teams" :height="480" :gap="14" />
   </section>
 </template>
